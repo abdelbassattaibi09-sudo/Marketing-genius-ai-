@@ -19,3 +19,4 @@ Integration (Future): Connect with marketing platforms and analytics tools for s
 Goal:
 
 Empower marketers and businesses to develop creative, effective, and data-driven marketing strategies using smart AI technology.
+Developers ; Taibi Abdelbassat   Amier Rihab 
